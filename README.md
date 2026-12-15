@@ -77,16 +77,6 @@ JOIN #general
 PRIVMSG #general :Hello everyone
 ```
  
-### Testing partial messages
- 
-To check that the per-client buffer works, send a command in several pieces:
- 
-```
-printf 'PRIVMSG #general :hel' | nc -C 127.0.0.1 6667
-```
- 
-or, in an interactive `nc` session, use `Ctrl+D` to send the data in fragments. The server must wait for the end of the line before executing the command.
- 
 ## Supported commands
  
 | Command | Purpose |
