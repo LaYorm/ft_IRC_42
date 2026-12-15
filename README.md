@@ -117,7 +117,7 @@ PRIVMSG #general :Hello everyone
 - [RFC 1459](https://datatracker.ietf.org/doc/html/rfc1459): Internet Relay Chat Protocol
 - [RFC 2812](https://datatracker.ietf.org/doc/html/rfc2812): IRC Client Protocol
 - [Modern IRC Client Protocol](https://modern.ircdocs.horse/)
-- [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/)
+- [Socket Programming]([https://beej.us/guide/bgnet/](https://www.geeksforgeeks.org/cpp/socket-programming-in-cpp/))
 - `man 2 poll`, `man 2 socket`, `man 2 fcntl`, `man 2 recv`, `man 2 send`
  
 ## Authors
