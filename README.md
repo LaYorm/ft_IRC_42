@@ -123,5 +123,4 @@ PRIVMSG #general :Hello everyone
 ## Authors
  
 - yorimek: [GitHub](https://github.com/LaYorm)
-- <teammate_login>
  
