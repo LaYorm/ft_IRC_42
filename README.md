@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by yorimek, <teammate_login>.*
+*This project has been created as part of the 42 curriculum by yorimek, pthibaud*
  
 # ft_irc
  
